@@ -38,4 +38,4 @@ puppet apply --modulepath=/puppet/modules /puppet/code/site.pp
 
 You should see the catalog applied and you will have a managed ssh configuration.
 
-Next up: modifying the config
+Next up: [modifying the config](https://github.com/tlcowling/puppet-ssh/wiki/Modifying-Config)
