@@ -1,5 +1,3 @@
-# Getting Started 
-
 ## Masterless puppet with librarian-puppet
 
 We'll start with a masterless setup.  
